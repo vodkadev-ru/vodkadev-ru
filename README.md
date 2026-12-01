@@ -30,6 +30,7 @@ visitor@github:~$ cat contacts.txt
 telegram   @slime_developer     https://t.me/slime_developer
 discord    @_vodkadev_ (main)   https://discord.com/users/1369530593527988244
 discord    slime.coder (alt)    https://discord.com/users/819547571265470505
+discord    slime.developer (alt)    https://discord.com/users/598802665522200598
 vrchat     vоdkadev
 donate     https://dalink.to/vodkadev_ru
 ```
